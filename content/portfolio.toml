@@ -146,6 +146,16 @@ visual = { src = "docs/demo.svg", ref = "0c2e9e84d1451f539927dae2c334266710a2792
 # ---------- software ----------
 
 [[project]]
+id = "onerig"
+title = "onerig"
+repo = "NecmiKural/onerig"
+group = "software"
+status = "show"
+short = "Rust rig that hands coding tasks between agent CLIs"
+card = "A single Rust binary that drives the coding-agent CLIs you already use as subprocesses: Claude Code plans and reviews, cheaper agents such as DeepSeek through Codex do the work in separate git worktrees, and when one runs out of quota the task moves to the next with a hand-over. It never calls a model API itself, and never merges, pushes or deletes. Early: the whole loop runs end to end with real harnesses."
+stack = ["Rust", "Claude Code", "Codex", "git"]
+
+[[project]]
 id = "crossfade"
 title = "crossfade"
 repo = "NecmiKural/crossfade"
