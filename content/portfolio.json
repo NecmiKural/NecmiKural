@@ -217,6 +217,41 @@
       ]
     },
     {
+      "id": "onerig",
+      "title": "onerig",
+      "group": "software",
+      "label": null,
+      "ref": null,
+      "short": "Rust rig that hands coding tasks between agent CLIs",
+      "pitch": null,
+      "card": "A single Rust binary that drives the coding-agent CLIs you already use as subprocesses: Claude Code plans and reviews, cheaper agents such as DeepSeek through Codex do the work in separate git worktrees, and when one runs out of quota the task moves to the next with a hand-over. It never calls a model API itself, and never merges, pushes or deletes. Early: the whole loop runs end to end with real harnesses.",
+      "stack": [
+        "Rust",
+        "Claude Code",
+        "Codex",
+        "git"
+      ],
+      "byline": "Personal project",
+      "flags": {
+        "synthetic_data": false,
+        "course": null,
+        "team_size": null,
+        "role": null
+      },
+      "urls": {
+        "repo": "https://github.com/NecmiKural/onerig",
+        "release": null,
+        "results": null,
+        "visual": null,
+        "demo": null,
+        "space": null,
+        "extra": []
+      },
+      "visuals": [],
+      "demo_note": null,
+      "claims": []
+    },
+    {
       "id": "crossfade",
       "title": "crossfade",
       "group": "software",
