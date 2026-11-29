@@ -146,6 +146,18 @@ visual = { src = "docs/demo.svg", ref = "0c2e9e84d1451f539927dae2c334266710a2792
 # ---------- software ----------
 
 [[project]]
+id = "nunchi"
+title = "Nunchi"
+repo = "nunchi-app/nunchi"
+group = "software"
+status = "show"
+short = "Live translator for two people sharing one phone"
+card = "A live translator for face-to-face conversations on one shared phone: each person gets half of the screen in their own language, and an LLM translates every message with the whole conversation in mind, keeping names, pronouns and Korean honorifics consistent. A static PWA with no server; the DeepSeek or other OpenAI-compatible key stays on the phone. Early, and in active development."
+stack = ["TypeScript", "Vite", "PWA", "Vitest"]
+demo = "https://nunchi-app.github.io/nunchi/"
+demo_note = "live PWA; needs your own DeepSeek or OpenAI-compatible API key"
+
+[[project]]
 id = "onerig"
 title = "onerig"
 repo = "NecmiKural/onerig"

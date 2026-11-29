@@ -217,6 +217,41 @@
       ]
     },
     {
+      "id": "nunchi",
+      "title": "Nunchi",
+      "group": "software",
+      "label": null,
+      "ref": null,
+      "short": "Live translator for two people sharing one phone",
+      "pitch": null,
+      "card": "A live translator for face-to-face conversations on one shared phone: each person gets half of the screen in their own language, and an LLM translates every message with the whole conversation in mind, keeping names, pronouns and Korean honorifics consistent. A static PWA with no server; the DeepSeek or other OpenAI-compatible key stays on the phone. Early, and in active development.",
+      "stack": [
+        "TypeScript",
+        "Vite",
+        "PWA",
+        "Vitest"
+      ],
+      "byline": "Personal project",
+      "flags": {
+        "synthetic_data": false,
+        "course": null,
+        "team_size": null,
+        "role": null
+      },
+      "urls": {
+        "repo": "https://github.com/nunchi-app/nunchi",
+        "release": null,
+        "results": null,
+        "visual": null,
+        "demo": "https://nunchi-app.github.io/nunchi/",
+        "space": null,
+        "extra": []
+      },
+      "visuals": [],
+      "demo_note": "live PWA; needs your own DeepSeek or OpenAI-compatible API key",
+      "claims": []
+    },
+    {
       "id": "onerig",
       "title": "onerig",
       "group": "software",
