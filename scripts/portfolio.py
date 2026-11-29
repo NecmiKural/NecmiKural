@@ -659,7 +659,8 @@ def check_online(data: dict, terms: list[str]) -> list[str]:
         )
     for url in sorted(links):
         status = got[url][0]
-        if status != 200 and not (status == 999 and "linkedin.com" in url):
+        # LinkedIn answers bots with 999 or 429; neither means the profile link is broken.
+        if status != 200 and not (status in (429, 999) and "linkedin.com" in url):
             errors.append(f"link {url} returned {status}")
     n = sum(len(claims(p)) for p in projects)
     print(
