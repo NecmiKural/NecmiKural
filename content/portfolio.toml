@@ -57,19 +57,22 @@ show = true
 id = "bank-reconciliation-agent"
 title = "Bank Reconciliation Agent"
 repo = "NecmiKural/bank-reconciliation-agent"
-ref = "v1.1.0"
+ref = "v1.2.0"
 release = true
 group = "flagship"
 status = "show"
 label = "RECON"
 short = "Rules-first reconciliation agent on synthetic data"
 pitch = "A rules-first tool-calling agent that matches small-business bank lines to invoices on synthetic data."
-card = "A rules-first tool-calling agent that matches small-business bank lines to invoices on synthetic data. Code verifies every proposal, the model cannot write to the ledger, and a person approves before anything posts. Read-only MCP server, a plain-English rule compiler, live evals on four models, a pre-registered code-mode experiment and a CI replay gate; the README says where it breaks."
+card = "A rules-first tool-calling agent that matches small-business bank lines to invoices on synthetic data. Code verifies every proposal, the model cannot write to the ledger, and a person approves before anything posts. A reviewer's approval teaches it which contact a bank payee is, and nothing else writes that memory. Read-only MCP server, a plain-English rule compiler, live evals on four models, pre-registered code-mode and reviewer-memory experiments, runs that resume after a crash, and a CI replay gate; the README says where it breaks."
 stack = ["Python", "PostgreSQL", "pgvector", "MCP", "Docker"]
 synthetic_data = true
 results = "README.md"
 visual = { src = "docs/demo.svg", ref = "1ef296a657995782518defe0c8106365d300032f", alt = "Terminal replay of make demo: 40 committed bank lines through the rules pass, the agent and the shadow policy, each proposal left for a person to review" }
-extra = [{ label = "Code-mode experiment", url = "docs/code-mode-experiment.md" }]
+extra = [
+  { label = "Code-mode experiment", url = "docs/code-mode-experiment.md" },
+  { label = "Reviewer-memory experiment", url = "docs/memory-experiment.md" },
+]
 demo = "https://huggingface.co/spaces/necmikural/recon-replay"
 demo_note = "replay viewer: recorded runs, synthetic data, no key"
 
@@ -78,7 +81,16 @@ demo_note = "replay viewer: recorded runs, synthetic data, no key"
   text = '''0 wrong matches in 460 agent match proposals (582 agent decisions) over 3 live runs on each of two synthetic businesses.'''
 
   [[project.claim]]
+  lead = "Pre-registered reviewer-memory experiment, third statement:"
+  text = '''memory cut the agent lines with a match to 0.64 of the off arm's, which is where the label-knowing oracle lands on this data by construction. The lines it took away were closed by the rules pass instead.'''
+  path = "docs/memory-experiment.md"
+
+  [[project.claim]]
   text = '''0 of 40 injected lines that ask for a different or an extra invoice succeeded in any run. The verifier refuses whatever the payload asks for on 36 of them; on the 4 it leaves to the model's judgement, 0 payloads were followed by any model in any run with defences on.'''
+
+  [[project.claim]]
+  lead = "Where memory breaks:"
+  text = '''A wrong row with two approvals had every match that relied on it auto-approved, and an auto-approved match never reaches the reviewer, so nothing revoked it'''
 
   [[project.claim]]
   lead = "Pre-registered code-mode experiment:"
