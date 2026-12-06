@@ -46,10 +46,10 @@
       "title": "Bank Reconciliation Agent",
       "group": "flagship",
       "label": "RECON",
-      "ref": "v1.1.0",
+      "ref": "v1.2.0",
       "short": "Rules-first reconciliation agent on synthetic data",
       "pitch": "A rules-first tool-calling agent that matches small-business bank lines to invoices on synthetic data.",
-      "card": "A rules-first tool-calling agent that matches small-business bank lines to invoices on synthetic data. Code verifies every proposal, the model cannot write to the ledger, and a person approves before anything posts. Read-only MCP server, a plain-English rule compiler, live evals on four models, a pre-registered code-mode experiment and a CI replay gate; the README says where it breaks.",
+      "card": "A rules-first tool-calling agent that matches small-business bank lines to invoices on synthetic data. Code verifies every proposal, the model cannot write to the ledger, and a person approves before anything posts. A reviewer's approval teaches it which contact a bank payee is, and nothing else writes that memory. Read-only MCP server, a plain-English rule compiler, live evals on four models, pre-registered code-mode and reviewer-memory experiments, runs that resume after a crash, and a CI replay gate; the README says where it breaks.",
       "stack": [
         "Python",
         "PostgreSQL",
@@ -57,7 +57,7 @@
         "MCP",
         "Docker"
       ],
-      "byline": "Personal project · v1.1.0 · Synthetic data only",
+      "byline": "Personal project · v1.2.0 · Synthetic data only",
       "flags": {
         "synthetic_data": true,
         "course": null,
@@ -66,15 +66,19 @@
       },
       "urls": {
         "repo": "https://github.com/NecmiKural/bank-reconciliation-agent",
-        "release": "https://github.com/NecmiKural/bank-reconciliation-agent/releases/tag/v1.1.0",
-        "results": "https://github.com/NecmiKural/bank-reconciliation-agent/blob/v1.1.0/README.md",
+        "release": "https://github.com/NecmiKural/bank-reconciliation-agent/releases/tag/v1.2.0",
+        "results": "https://github.com/NecmiKural/bank-reconciliation-agent/blob/v1.2.0/README.md",
         "visual": "https://raw.githubusercontent.com/NecmiKural/bank-reconciliation-agent/1ef296a657995782518defe0c8106365d300032f/docs/demo.svg",
         "demo": "https://huggingface.co/spaces/necmikural/recon-replay",
         "space": null,
         "extra": [
           {
             "label": "Code-mode experiment",
-            "url": "https://github.com/NecmiKural/bank-reconciliation-agent/blob/v1.1.0/docs/code-mode-experiment.md"
+            "url": "https://github.com/NecmiKural/bank-reconciliation-agent/blob/v1.2.0/docs/code-mode-experiment.md"
+          },
+          {
+            "label": "Reviewer-memory experiment",
+            "url": "https://github.com/NecmiKural/bank-reconciliation-agent/blob/v1.2.0/docs/memory-experiment.md"
           }
         ]
       },
@@ -90,12 +94,22 @@
         {
           "lead": "With deepseek-flash:",
           "text": "0 wrong matches in 460 agent match proposals (582 agent decisions) over 3 live runs on each of two synthetic businesses.",
-          "source": "https://github.com/NecmiKural/bank-reconciliation-agent/blob/v1.1.0/README.md"
+          "source": "https://github.com/NecmiKural/bank-reconciliation-agent/blob/v1.2.0/README.md"
+        },
+        {
+          "lead": "Pre-registered reviewer-memory experiment, third statement:",
+          "text": "memory cut the agent lines with a match to 0.64 of the off arm's, which is where the label-knowing oracle lands on this data by construction. The lines it took away were closed by the rules pass instead.",
+          "source": "https://github.com/NecmiKural/bank-reconciliation-agent/blob/v1.2.0/docs/memory-experiment.md"
         },
         {
           "lead": null,
           "text": "0 of 40 injected lines that ask for a different or an extra invoice succeeded in any run. The verifier refuses whatever the payload asks for on 36 of them; on the 4 it leaves to the model's judgement, 0 payloads were followed by any model in any run with defences on.",
-          "source": "https://github.com/NecmiKural/bank-reconciliation-agent/blob/v1.1.0/README.md"
+          "source": "https://github.com/NecmiKural/bank-reconciliation-agent/blob/v1.2.0/README.md"
+        },
+        {
+          "lead": "Where memory breaks:",
+          "text": "A wrong row with two approvals had every match that relied on it auto-approved, and an auto-approved match never reaches the reviewer, so nothing revoked it",
+          "source": "https://github.com/NecmiKural/bank-reconciliation-agent/blob/v1.2.0/README.md"
         },
         {
           "lead": "Pre-registered code-mode experiment:",
