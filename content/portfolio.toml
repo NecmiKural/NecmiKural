@@ -22,6 +22,19 @@ url = "https://github.com/NecmiKural"
 icon = "assets/icons/github.svg"
 show = true
 
+# The README shows the site first, as a badge with its address; the site skips the link to itself.
+[[link]]
+label = "Website"
+url = "https://necmikural.github.io"
+icon = "assets/icons/website.svg"
+show = true
+
+[[link]]
+label = "Email"
+url = "mailto:necmibkural@gmail.com"
+icon = "assets/icons/email.svg"
+show = true
+
 [[link]]
 label = "LinkedIn"
 url = "https://www.linkedin.com/in/necmikural/"
@@ -32,12 +45,6 @@ show = true
 label = "Hugging Face"
 url = "https://huggingface.co/necmikural"
 icon = "assets/icons/huggingface.svg"
-show = true
-
-[[link]]
-label = "Website"
-url = "https://necmikural.github.io"
-icon = "assets/icons/website.svg"
 show = true
 
 [[link]]

@@ -51,7 +51,7 @@ BANNED = (
 )  # fmt: skip
 PII = (re.compile(r"[\w.+-]+@[\w-]+\.[\w.]+"), re.compile(r"\+?\d[\d ()]{8,}\d"))
 URL = re.compile(r"https?://[^\s)\"'<>]+")
-NOT_PII = re.compile(URL.pattern + r"|\b[0-9a-f]{40}\b")  # links and commit SHAs
+NOT_PII = re.compile(URL.pattern + r"|mailto:[^\s)\"'<>]+|\b[0-9a-f]{40}\b")  # links, mailto links, commit SHAs
 SEP = " · "
 COURSEWORK = "Coursework, University of Waikato"
 HEADINGS = {
@@ -690,6 +690,7 @@ def selftest() -> None:
     assert lint("production-ready", "f") and not lint("reproduction is fine", "f")
     assert lint("Mail me at a.b@example.org", "f") and lint("call +64 21 123 4567", "f")
     assert not lint("27 of 30, 582 decisions, https://x.org/a/1234567890123", "f")
+    assert not lint('<a href="mailto:a.b@example.org">', "f") and lint("mailto: a.b@example.org", "f")
     hit = lint("Our secret is Zorblat.", "f", terms=["nothing", "zorblat"])
     assert hit == ["f:1: private term #2"] and "orblat" not in hit[0].lower()
     assert all(len(g.split()) == 7 and all(len(r) == 5 for r in g.split()) for g in GLYPHS.values())
