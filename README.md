@@ -8,7 +8,7 @@
 **Necmi Kural.** Software engineer. Backends in C# and .NET, web and mobile apps, AI systems and machine learning.<br>
 Postgraduate Diploma in Computer Science with Master of AI coursework, University of Waikato, based in Aotearoa.
 
-<a href="https://necmikural.github.io"><img src="assets/icons/website.svg" height="32" alt="Website"></a> <a href="mailto:necmibkural@gmail.com"><img src="assets/icons/email.svg" height="32" alt="Email"></a> <a href="https://www.linkedin.com/in/necmikural/"><img src="assets/icons/linkedin.svg" height="32" alt="LinkedIn"></a> <a href="https://huggingface.co/necmikural"><img src="assets/icons/huggingface.svg" height="32" alt="Hugging Face"></a> <a href="https://www.kaggle.com/necmikural"><img src="assets/icons/kaggle.svg" height="32" alt="Kaggle"></a> [CV (PDF)](https://necmikural.github.io/cv/necmi-kural-cv.pdf)
+<a href="https://necmikural.github.io"><img src="assets/icons/website.svg" height="32" alt="Website"></a> <a href="mailto:necmibkural@gmail.com"><img src="assets/icons/email.svg" height="32" alt="Email"></a> <a href="https://www.linkedin.com/in/necmikural/"><img src="assets/icons/linkedin.svg" height="32" alt="LinkedIn"></a> <a href="https://huggingface.co/necmikural"><img src="assets/icons/huggingface.svg" height="32" alt="Hugging Face"></a> <a href="https://www.kaggle.com/necmikural"><img src="assets/icons/kaggle.svg" height="32" alt="Kaggle"></a> <a href="https://necmikural.github.io/cv/necmi-kural-cv.pdf"><img src="assets/icons/cv.svg" height="32" alt="CV (PDF)"></a>
 
 <sub>Numbers below are quoted word for word from each project's README at the linked tag or commit; CI checks weekly that they are still there.</sub>
 

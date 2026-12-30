@@ -56,6 +56,7 @@ show = true
 [[link]]
 label = "CV (PDF)"
 url = "https://necmikural.github.io/cv/necmi-kural-cv.pdf"
+icon = "assets/icons/cv.svg"
 show = true
 
 # ---------- flagships ----------
