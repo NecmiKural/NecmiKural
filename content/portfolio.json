@@ -42,7 +42,8 @@
     },
     {
       "label": "CV (PDF)",
-      "url": "https://necmikural.github.io/cv/necmi-kural-cv.pdf"
+      "url": "https://necmikural.github.io/cv/necmi-kural-cv.pdf",
+      "icon": "assets/icons/cv.svg"
     }
   ],
   "projects": [
